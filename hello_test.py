@@ -1,0 +1,176 @@
+# Exercise 1: Simple Calculator
+# define numbers in your code as variables, then perform the operations and print the results.
+# The sum
+# The difference
+# The product
+# The quotient
+# The remainder
+#The result of raising the first number to the power of the second
+
+# odd_numbers = 13
+# even_numbers = 12
+# print((odd_numbers)+(even_numbers))
+
+# print((odd_numbers)-(even_numbers))
+
+
+# print("total_cost:",odd_numbers**even_numbers)
+
+
+
+
+# this methos is called slicing
+# courses = ('history','maths','physics','comsci')
+# print(courses[2:])
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
